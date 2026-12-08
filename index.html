@@ -29,7 +29,7 @@
     <div class="container">
         <h1>Privacy Policy</h1>
         <div class="subtitle">SCANEAT</div>
-        <p class="updated">Last updated: December 6, 2026</p>
+        <p class="updated">Last updated: December 8, 2026</p>
 
         <p>Scan&Eat ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains what information we collect, how we use it, and your rights regarding your data.</p>
 
@@ -39,10 +39,10 @@
         <p>Scan&Eat requests access to your device camera and photo library solely to capture or select images of restaurant menus for analysis. We do not access any other photos or media on your device.</p>
 
         <p><strong>Menu Text Data</strong></p>
-        <p>When you scan a menu, text recognition (OCR) is performed entirely on your device using Apple's Vision framework. The extracted text is sent through our backend hosted by Railway to OpenAI to identify dishes, estimate recipe portions, and match food references. The scanner asks for permission before sharing menu text with AI. Once you enable AI sharing, recognized menu text is sent automatically after you capture or choose a photo. Photograph only the menu and avoid personal details. You can turn off future AI sharing in Settings. We do not store this text on our servers.</p>
+        <p>When you scan a menu, text recognition (OCR) is performed entirely on your device using Apple's Vision framework. For version 1.2.3 and later, you can also choose a text-based PDF menu; text extraction takes place locally on your device. The extracted text is sent through our backend hosted by Railway to OpenAI to identify dishes, estimate recipe portions, and match food references. The scanner asks for permission before sharing menu text with AI. Once you enable AI sharing, recognized menu text is sent automatically after you capture or choose a photo or PDF menu. Select only the menu and avoid personal details. You can turn off future AI sharing in Settings. We do not store this text on our servers.</p>
 
         <p><strong>Images</strong></p>
-        <p>Your photos are never uploaded to any server. All image processing happens locally on your device. Only the extracted text is transmitted for AI analysis.</p>
+        <p>Your photos and PDF files are never uploaded to any server. Image processing and PDF text extraction happen locally on your device. Only the extracted text is transmitted for AI analysis.</p>
 
         <p><strong>Subscription Information</strong></p>
         <p>If you subscribe to Scan&Eat Pro, payment is processed entirely by Apple through the App Store. We do not collect, store, or have access to your payment information, credit card details, or Apple ID.</p>
@@ -57,7 +57,7 @@
         <h2>2. How We Use Your Information</h2>
         <p>We use the information solely to:</p>
         <ul>
-            <li>Recognize text from menu images (on-device)</li>
+            <li>Recognize text from menu images and extract text from selected PDFs (on-device)</li>
             <li>Send extracted menu text to AI for nutritional analysis</li>
             <li>Display analysis results within the app</li>
             <li>Store your scan history locally on your device</li>
@@ -66,7 +66,7 @@
         </ul>
 
         <h2>3. Data Storage</h2>
-        <p>Your latest 50 scan results, preferences and settings are stored locally on your device. You can remove saved scans in History. Daily operational aggregates are stored on our Railway-hosted backend for up to 90 days. Menu text and analysis content are processed in memory and are not retained by our application backend. IP addresses are used temporarily in memory for rate limiting, for up to one hour. Hosting and AI providers may process connection metadata and retain operational or security records under their own terms.</p>
+        <p>Your latest 50 scan results, preferences and settings are stored locally on your device. Version 1.2.3 also stores a local flag indicating whether the one free successful real scan has been used. The flag may persist in the device Keychain independently of scan history; it is not used to identify or track you on our servers. You can remove saved scans in History. Daily operational aggregates are stored on our Railway-hosted backend for up to 90 days. Menu text and analysis content are processed in memory and are not retained by our application backend. IP addresses are used temporarily in memory for rate limiting, for up to one hour. Hosting and AI providers may process connection metadata and retain operational or security records under their own terms.</p>
 
         <h2>4. Third-Party Services</h2>
         <p>Scan&Eat uses the following third-party services:</p>
@@ -83,7 +83,7 @@
         <p>We do not sell, trade, or share your personal information with any third parties, except for the processing by OpenAI and Railway, and optional advertising measurement by Meta, described above.</p>
 
         <h2>6. Data Retention</h2>
-        <p>You can delete local scan history in the app or remove the app to delete its local data. Operational aggregates expire after 90 days; they contain no customer identifiers and cannot be associated with an individual deletion request. Provider retention policies apply separately to data processed by OpenAI, Railway and Meta.</p>
+        <p>You can delete local scan history in the app. Removing the app deletes its ordinary local data, including saved history and preferences, but the one-free-scan marker may remain in the device Keychain independently of the app. Operational aggregates expire after 90 days; they contain no customer identifiers and cannot be associated with an individual deletion request. Provider retention policies apply separately to data processed by OpenAI, Railway and Meta.</p>
 
         <h2>7. Children's Privacy</h2>
         <p>Scan&Eat is not directed at children under the age of 13. We do not knowingly collect personal information from children.</p>
@@ -93,7 +93,7 @@
         <ul>
             <li>Delete your scan history at any time within the app</li>
             <li>Revoke camera and photo access through iOS Settings</li>
-            <li>Delete the app and all associated data from your device</li>
+            <li>Delete the app to remove its ordinary local data; the one-free-scan marker may remain in the device Keychain</li>
             <li>Cancel your subscription at any time through your Apple ID settings</li>
             <li>Withdraw optional advertising measurement consent in app Settings and revoke tracking permission in iOS Settings</li>
             <li>Contact us to request access, correction or deletion of personal data, where applicable</li>
